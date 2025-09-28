@@ -31,9 +31,6 @@ I've completed exciting AI projects that demonstrate my growing expertise in mac
 - **Discrete Optimization**: Modeling problems using MiniZinc
 - **AI Research**: Advanced machine learning techniques
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=elopezm3&show_icons=true&theme=dark)
-
 ## 🔗 Connect With Me
 - **LinkedIn**: [https://www.linkedin.com/in/esteban-lopez-mejia-1a8860217/](https://www.linkedin.com/in/esteban-lopez-mejia-1a8860217/)
 - **Email**: [estebanlopez_99@hotmail.com](mailto:estebanlopez_99@hotmail.com)
