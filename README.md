@@ -1,5 +1,7 @@
 # Esteban Lopez
 
+**Explore my work as a little Melbourne × Medellín town:** [estebanlopez.vercel.app](https://estebanlopez.vercel.app)
+
 Software engineer in Melbourne with over 4 years of experience. I build Rails and Python systems, and lately LLM features that are measured against real data before they ship. Master of Artificial Intelligence, Monash University (2026).
 
 I use Claude Code every day. I design and review everything it writes.
