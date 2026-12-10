@@ -1,38 +1,35 @@
-# Hi there! 👋 I'm Esteban Lopez
+# Esteban Lopez
 
-## 🚀 About Me
-I'm a **Software Developer** with extensive experience in **Ruby on Rails** application development. Beyond my professional work, I'm a passionate **AI Enthusiast** exploring the fascinating world of machine learning and artificial intelligence.
+Software engineer in Melbourne with over 4 years of experience. I build Rails and Python systems, and lately LLM features that are measured against real data before they ship. Master of Artificial Intelligence, Monash University (2026).
 
-## 🧠 AI Projects
+I use Claude Code every day. I design and review everything it writes.
 
-I've completed exciting AI projects that demonstrate my growing expertise in machine learning:
+## Featured projects
 
-### 🤖 [Multi-Agent Reinforcement Learning: Coordinated Package Delivery](https://github.com/elopezm3/multi-agent-rl-project)
-- **Achievement**: 78%+ success rate (exceeding 75% target) using novel staged training
-- **Technology**: Python, Q-Learning, Multi-Agent Systems
-- **Key Innovation**: Emergent collision avoidance through single-agent learning
-- **Performance**: 7,700% improvement over random agents
+**[llm-candidate-search](https://github.com/elopezm3/llm-candidate-search)**: finds the best candidates for a job from 97 CVs. Structured extraction, hybrid RAG, LangGraph, Langfuse and guardrails, every step measured on a hand reviewed golden set. On held out data the guardrails caught 7/7 discriminatory searches and blocked 0/12 legitimate ones. An LLM judge for the explanations reached Cohen's κ 0.93. Total API spend: USD 3.38.
+[Live demo](https://llm-candidate-search.vercel.app) · [Evals](https://llm-candidate-search.vercel.app/evals)
 
-### 🖼️ [Multi-Class Object Classification with ConvNeXt](https://github.com/elopezm3/multi-class-object-classification-convnext)
-- **Achievement**: 99.79% validation accuracy in just 2 epochs
-- **Technology**: PyTorch, ConvNeXt, Transfer Learning
-- **Dataset**: 8,000+ images across 20 object categories
-- **Strategy**: Two-phase training (frozen backbone → full fine-tuning)
+**[campaign-suggestions](https://github.com/elopezm3/campaign-suggestions)**: suggests email campaigns to send today, based on how contacts actually engaged. Rails and Vue, also exposed to AI agents through an MCP server. Agents can draft a campaign but by design can never send one.
+[Live demo](https://campaign-suggestions.onrender.com)
 
-## 💼 Professional Background
-- **Primary Expertise**: Ruby on Rails application development
-- **Education**: Master of AI, Monash University
+**[tic-monitor](https://github.com/elopezm3/tic-monitor)**: I've had facial and neck tics all my life. I built this to measure them with my laptop camera: MediaPipe face landmarks, hand labelled sessions and a personal classifier, inspired by CBIT therapy. Everything runs locally and no video leaves my machine. The counts show I'm improving. The automatic detector isn't there yet, and the decision log explains why.
 
-## 🎯 Current Studies
-- **Reinforcement Learning**: Multi-agent coordination and Q-learning
-- **Computer Vision**: Object classification and transfer learning
-- **Deep Learning**: PyTorch, modern architectures
-- **Multi-Agent Systems**: Coordination and emergent behaviors
-- **Discrete Optimization**: Modeling problems using MiniZinc
-- **AI Research**: Advanced machine learning techniques
+**[multi-agent-rl-project](https://github.com/elopezm3/multi-agent-rl-project)**: 4 agents learn to deliver packages on a grid without colliding, using Q learning. 78%+ success rate against a 75% target.
 
-## 🔗 Connect With Me
-- **LinkedIn**: [https://www.linkedin.com/in/esteban-lopez-mejia-1a8860217/](https://www.linkedin.com/in/esteban-lopez-mejia-1a8860217/)
-- **Email**: [estebanlopez_99@hotmail.com](mailto:estebanlopez_99@hotmail.com)
+**[multi-class-object-classification-convnext](https://github.com/elopezm3/multi-class-object-classification-convnext)**: transfer learning with ConvNeXt on 20 classes of images. 99.79% validation accuracy.
 
----
+## Smaller things I've built
+
+**[instrumental](https://github.com/elopezm3/instrumental)**: paste a YouTube URL or upload a song, get the instrumental back. A local tool built on yt-dlp, Demucs and Gradio.
+
+## Experience
+
+For the last 2.5 years at Forz, a US field service SaaS (Ruby on Rails, PostgreSQL), I built a two way QuickBooks integration that never duplicates invoices or payments, a Zoho CRM integration, the backend for an offline first mobile app, the WorkOS SSO migration, multi location inventory, and an OpenAI Vision feature in production that reads device locations from floorplan photos and replaced a manual process. Before that: Rails at Logan, and mechanical design engineering in Colombia (Bachelor of Mechanical Engineering, EAFIT).
+
+## Stack
+
+Ruby on Rails · PostgreSQL · Stimulus/Turbo · React · Vue · Python · FastAPI · Next.js · LangGraph · Langfuse · Qdrant · PyTorch · MediaPipe
+
+## Contact
+
+[estebanlopezm1999@gmail.com](mailto:estebanlopezm1999@gmail.com) · [LinkedIn](https://www.linkedin.com/in/esteban-lopez-mejia/)
