@@ -4,8 +4,6 @@
 
 Software engineer in Melbourne with over 4 years of experience. I build Rails and Python systems, and lately LLM features that are measured against real data before they ship. Master of Artificial Intelligence, Monash University (2026).
 
-I use Claude Code every day. I design and review everything it writes.
-
 ## Featured projects
 
 **[llm-candidate-search](https://github.com/elopezm3/llm-candidate-search)**: finds the best candidates for a job from 97 CVs. Structured extraction, hybrid RAG, LangGraph, Langfuse and guardrails, every step measured on a hand reviewed golden set. On held out data the guardrails caught 7/7 discriminatory searches and blocked 0/12 legitimate ones. An LLM judge for the explanations reached Cohen's κ 0.93. Total API spend: USD 3.38.
